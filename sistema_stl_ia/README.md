@@ -47,4 +47,4 @@ Escreva com as suas palavras:
 - Modelo usado: Claude
 - Um pedido que deu certo, e por que você acha que deu certo: 
 - Um pedido que deu errado, o que veio errado e como você mudou o pedido:
-- Uma coisa que a IA sugeriu e você recusou, e por quê:
+- Uma coisa que a IA sugeriu e você recusou, e por quê: Ela me propôs isso: se a pessoa digitar texto onde se espera um número, o programa pede o mesmo dado de novo. Recudei, pois faz mas sentido fazer o programa pedir o dado necessário, como: digite número
