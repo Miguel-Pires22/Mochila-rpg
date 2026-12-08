@@ -13,7 +13,7 @@ Itens (que contém nome, peso e quantidade), personagem (que possui nome) e inve
 
 ## O que dá para fazer
 
-O menu do espaço do inventário deve ser composto por uma tabela com 10 entradas, as quais devem totalizar no máximo 20kg. Os comandos possíveis serão a coleta, uso e descarta itens, com limite de peso e itens que
+O menu do espaço do inventário deve ser composto por uma tabela com 5 entradas, as quais devem totalizar no máximo 10 kg. Os comandos possíveis serão a coleta e descarta itens, com limite de peso e itens que
 se acumulam (três poções ocupam uma entrada com quantidade 3, essa sendo a quantidade máxima por entrada)
 
 ## Regras
@@ -34,11 +34,12 @@ classe de inventário vai indicar o número de entradas e peso disponíveis em c
 
 ## Exemplo de uso
 
+interface
 NOME: Thorfin
 
 INVENTÁRIO: 
-() ()  0/10 entradas
-() ()  0/20 kg
-() ()
-() ()
-() ()
+[espada(2kg)1]  2/5 entradas
+[poção(0.5)3]  3.5/10 kg
+[()]
+[()]
+[()]
