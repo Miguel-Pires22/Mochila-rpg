@@ -39,7 +39,7 @@ NOME: Thorfin
 
 INVENTÁRIO: 
 [espada(2kg)1]  2/5 entradas
-[poção(0.5)3]  3.5/10 kg
+[pocao(0.5)3]  3.5/10 kg
 [()]
 [()]
 [()]
@@ -80,7 +80,7 @@ R: Daria para coletar várias unidades de uma vez sim, e se só couber parte, es
 
 Existe uma lista fixa de itens conhecidos (espada 2 kg, poção 0,5 kg…)?
 Ou o usuário digita nome e peso a cada coleta? Se for assim e ele digitar "poção" com outro peso, o que acontece?
-R: Deverá ter uma lista fixa de itens conhecidos com suas respectivas características.
+R: Deverá ter uma lista fixa de itens conhecidos com suas respectivas características. Nomes sem acento no catálogo: "pocao" em vez de "poção", porque acentos digitados no terminal podem atrapalhar a busca.
 
 7. Como funciona o descarte?
 
@@ -111,7 +111,7 @@ R: As opções devem ser feitas desta maneira: 1-Coletar, 2-Descartar, 3-Ver inv
 
 11. Os itens aparecem em que ordem?
 Por ordem de coleta, por nome ou por peso? Isso importa porque o enunciado exige sort ou find com operator</operator== numa classe sua.
-R: Os itens aparecerão por ordem de coleta.
+R: Os itens aparecerão por ordem de peso, do menor para o maior.
 
 Perguntas de detalhe
 
