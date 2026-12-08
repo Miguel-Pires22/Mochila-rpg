@@ -17,28 +17,37 @@ discordar de alguma, me diga e eu ajusto o plano antes de começar.
    *Proposta:* reordenar **só depois de uma coleta**. No descarte, o buraco
    fica onde estava. Na coleta seguinte, os itens ocupam os buracos e tudo é
    reordenado por peso, com as entradas vazias no fim.
+   R: Aplique a proposta.
 2. **Ordenar pelo peso de quê?** Do item (0,5 kg da poção) ou da entrada
    inteira (1,5 kg para 3 poções)? O exemplo da descrição mostra a espada
    (2 kg) antes da poção, o que não bate com nenhuma das duas.
    *Proposta:* peso **unitário do item**, do menor para o maior. Assim, duas
    entradas de poção ficam juntas. Empate: ordem alfabética do nome.
+   R: Aplique a proposta.
 3. **Onde fica a quantidade.** *Proposta:* fora do `Item`, numa classe
    `Entrada` (item + quantidade). A poção é sempre a mesma poção, mas cada
    entrada tem uma quantidade diferente. Explicação na seção 1.
+   R: Aplique a proposta.
 4. **Limites fixos.** *Proposta:* 5 entradas, 10 kg e 3 por entrada são
    constantes da classe `Inventario`.
+   R: Aplique a proposta.
 5. **Erros.** *Proposta:* se a pessoa digitar texto onde se espera um número,
-   o programa pede **o mesmo dado de novo**. Se uma regra for quebrada (item
-   que não existe, entrada vazia, inventário cheio), mostra a mensagem e
+   o programa pede **o mesmo dado de novo**.
+   R: Faça o programa pedir o dado necessário, como: digite número
+   Se uma regra for quebrada (item que não existe, entrada vazia, inventário cheio), mostra a mensagem e
    **volta ao menu**.
+   R: Aplique a proposta, porém, também dê uma justificativa dependendo do motivo breve como: inventário cheio ; volta ao menu.
 6. **Nomes.** *Proposta:* o nome tem que ser igual ao do catálogo, que é
    mostrado antes de perguntar. `Pocao` com maiúscula não é encontrado.
+   R: Aplique a proposta.
 7. **Formato da tabela.** *Proposta:* `[pocao (0.5 kg) x3]`, peso com uma casa
    decimal, e `[()]` para entrada vazia. O resumo fica ao lado, como no seu
    exemplo: `2/5 entradas`, `3.5/10.0 kg`.
+   R: Aplique a proposta.
 8. **Catálogo.** Você não listou os itens. *Proposta:* espada 2,0 kg,
    escudo 3,0 kg, arco 1,5 kg, corda 1,0 kg, pocao 0,5 kg e pao 0,3 kg. Troque
    à vontade.
+   R: Aplique a proposta, mas adicione mais itens ao seu critério.
 
 ---
 
