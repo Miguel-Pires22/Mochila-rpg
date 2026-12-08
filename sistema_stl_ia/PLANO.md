@@ -47,7 +47,7 @@ discordar de alguma, me diga e eu ajusto o plano antes de começar.
 8. **Catálogo.** Você não listou os itens. *Proposta:* espada 2,0 kg,
    escudo 3,0 kg, arco 1,5 kg, corda 1,0 kg, pocao 0,5 kg e pao 0,3 kg. Troque
    à vontade.
-   R: Aplique a proposta, mas adicione mais itens ao seu critério.
+   R: Aplique a proposta, mas adicione mais 5 itens ao seu critério.
 
 ---
 
