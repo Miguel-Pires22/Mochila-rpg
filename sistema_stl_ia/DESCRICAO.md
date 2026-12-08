@@ -34,4 +34,11 @@ classe de inventário vai indicar o número de entradas e peso disponíveis em c
 
 ## Exemplo de uso
 
+NOME: Thorfin
 
+INVENTÁRIO: 
+() ()  0/10 entradas
+() ()  0/20 kg
+() ()
+() ()
+() ()
