@@ -5,34 +5,33 @@ em itálico quando preencher.
 
 ## Nome e ideia
 
-_Duas ou três frases: o que o sistema é e para quem serve._
+Mochila-rpg
 
 ## O que o sistema guarda
 
-_As coisas que o sistema cadastra (livros, times, itens...) e o que cada uma
-tem (nome, preço, quantidade...)._
+Itens (que contém nome, peso e quantidade), personagem (que possui nome) e inventário (que possui limite de espaço)
 
 ## O que dá para fazer
 
-_Cada opção do menu ou cada comando, com o que ele pede e o que mostra._
+O menu do espaço do inventário deve ser composto por uma tabela com 10 entradas, as quais devem totalizar no máximo 20kg. Os comandos possíveis serão a coleta, uso e descarta itens, com limite de peso e itens que
+se acumulam (três poções ocupam uma entrada com quantidade 3, essa sendo a quantidade máxima por entrada)
 
 ## Regras
 
-_O que é permitido e o que não é. Por exemplo: não pode haver dois livros com
-o mesmo título; nota vai de 0 a 10; a tabela ordena por pontos e, empatando,
-por saldo de gols._
+Não deve ser permitido a coleta de novos itens quando o espaço do inventário estiver no máximo. Itens com mais de 2kg só podem ter uma quantidade de 1 em sua entrada. 
 
 ## Quando algo dá errado
 
-_O que o sistema faz quando o item procurado não existe, quando o cadastro já
-existe, quando a lista está vazia, quando a entrada é inválida._
+mostre uma mensagem de erro com uma breve indicação do motivo e depois volte da onde parou antes do erro.
 
 ## Classes que eu imagino
 
-_Uma linha para cada classe: o nome e a responsabilidade dela. Não precisa
-ser a versão final; o plano com a IA pode mudar isso._
+classe de pessoa vai indicar o nome personagem do indivíduo
+
+classe de itens vai indicar o nome, peso e quantidade do item na entrada selecionada
+
+classe de inventário vai indicar o número de entradas e peso disponíveis em contraste com a quantidade total
 
 ## Exemplo de uso
 
-_Uma sequência curta de uso e o que aparece na tela, do jeito que você
-imagina._
+
