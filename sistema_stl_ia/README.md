@@ -54,14 +54,13 @@ g++ -std=c++11 -Wall -Wextra testes/teste_personagem.cpp src/Item.cpp src/Entrad
 
 | Onde | O quê | Por quê |
 | --- | --- | --- |
-| `Catalogo` — `std::map<std::string, Item>` | Todos os itens do jogo: o **nome** é a chave e o `Item` (nome e peso) é o valor. | A busca é sempre pelo nome digitado, e o `find` do `map` faz isso direto. O `map` também guarda as chaves em ordem, então o catálogo aparece em **ordem alfabética** sem precisar ordenar. Com um `vector`, seria preciso percorrer a lista inteira para achar um item. |
-| `Inventario` — `std::vector<Entrada>` | As **5 entradas** da mochila, cada uma com um item e a quantidade dele. As posições são os índices de 0 a 4. | O tamanho é fixo e o acesso pela posição (`entradas[posicao]`) é direto, que é exatamente o que o descarte precisa. Também é o container mais simples de ordenar com `std::sort`. |
-| `Inventario::posicoesLivres()` — `std::set<int>` | Os índices das **entradas vazias**. | Guarda as posições **sem repetição e em ordem**: `*begin()` é o primeiro espaço livre, onde entra um item novo, e `size()` diz quantas entradas sobram. Ele é montado na hora a partir do `vector`, então nunca fica desatualizado. |
+| `Catalogo` — `std::map<std::string, Item>` | Todos os itens do jogo: o nome é a chave e o `Item` (nome e peso) é o valor. | A busca é sempre pelo nome digitado, e o `find` do `map` faz isso direto. O `map` também guarda as chaves em ordem, então o catálogo aparece em **ordem alfabética** sem precisar ordenar. Com um `vector`, seria preciso percorrer a lista inteira para achar um item. |
+| `Inventario` — `std::vector<Entrada>` | As 5 entradas da mochila, cada uma com um item e a quantidade dele. As posições são os índices de 0 a 4. | O tamanho é fixo e o acesso pela posição (`entradas[posicao]`) é direto, que é exatamente o que o descarte precisa. Também é o container mais simples de ordenar com `std::sort`. |
+| `Inventario::posicoesLivres()` — `std::set<int>` | Os índices das entradas vazias. | Guarda as posições sem repetição e em ordem: `*begin()` é o primeiro espaço livre, onde entra um item novo, e `size()` diz quantas entradas sobram. Ele é montado na hora a partir do `vector`, então nunca fica desatualizado. |
 | `Inventario::ordenar()` — `std::sort` (`<algorithm>`) | Ordena as entradas depois de cada coleta. | Usa o `operator<` da `Entrada`: o item mais leve vem primeiro, o empate é decidido pela ordem alfabética e as entradas vazias ficam no fim. Assim não é preciso escrever um algoritmo de ordenação à mão. |
 | `Catalogo::adicionar()` — `std::make_pair` (`<utility>`) | Monta o par (nome, item) para inserir no `map`. | `Item` não tem construtor sem parâmetros, então `itens[nome] = item` não compila. O `insert` com um par pronto resolve isso. |
-| `mostrarCatalogo()` em `Interface.cpp` — `std::map::const_iterator` | Percorre o catálogo para mostrar os itens na tela. | Como o `map` já está ordenado pela chave, a lista sai em ordem alfabética **sem precisar ordenar**. |
+| `mostrarCatalogo()` em `Interface.cpp` — `std::map::const_iterator` | Percorre o catálogo para mostrar os itens na tela. | Como o `map` já está ordenado pela chave, a lista sai em ordem alfabética sem precisar ordenar. |
 
-> **Observação:** o `std::string`, usado em todas as classes para nomes, também faz parte da biblioteca padrão do C++.
 
 ## Como usei a IA
 
