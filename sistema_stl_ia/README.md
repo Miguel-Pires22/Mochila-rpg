@@ -50,7 +50,7 @@ g++ -std=c++11 -Wall -Wextra testes/teste_personagem.cpp src/Item.cpp src/Entrad
 
 ## Onde uso a STL
 
-Escreva esta seção sem IA. Para cada container ou algoritmo da STL que o
+Para cada container ou algoritmo da STL que o
 sistema usa: em que classe ele está, o que guarda, e por que você escolheu
 ele e não outro.
 
