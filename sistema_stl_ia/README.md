@@ -64,7 +64,7 @@ Escreva com as suas palavras:
 
 - Modelo usado: Claude
   
-- Um pedido que deu certo, e por que você acha que deu certo:
+- Um pedido que deu certo, e por que você acha que deu certo: A etapa 10 que rodou todos os testes, os quais deram certo.
   
 - Um pedido que deu errado, o que veio errado e como você mudou o pedido: Ao pedir a implementação do sistema de peso à ia, ela utilizou apenas uma casa decimal na medida de kg. Assim, valores como 50 g  retornavam como 0.1 kg e não o valor correto, que no caso seria 0.05 kg. Dessa forma, pedi para a ia alterar os arquivos interface.cpp e .hpp, trocando o setprecision(1) por setprecision(2).
   
