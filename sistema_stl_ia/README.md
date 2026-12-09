@@ -1,10 +1,9 @@
-# Nome do sistema
+# Mochila-rpg
 
 Atividade da Unidade 2 de Linguagem de Programação I. Leia `ENUNCIADO.md`
 antes de começar.
 
-Uma frase dizendo o que o sistema faz. A descrição completa está em
-`DESCRICAO.md`.
+Simulador de inventário de um jogo de rpg.
 
 ## Arquivos
 
@@ -26,9 +25,28 @@ Uma frase dizendo o que o sistema faz. A descrição completa está em
 g++ -std=c++11 -Wall -Wextra src/*.cpp -Iinclude -o sistema
 ./sistema
 ```
+Compilar e executar testes
 
-Se o comando mudar, atualize esta seção. Na correção eu vou usar o que
-estiver escrito aqui.
+g++ -std=c++11 -Wall -Wextra testes/teste_item.cpp src/Item.cpp -Iinclude -o teste_item
+./teste_item
+
+g++ -std=c++11 -Wall -Wextra testes/teste_catalogo.cpp src/Item.cpp src/Catalogo.cpp -Iinclude -o teste_catalogo
+./teste_catalogo
+
+g++ -std=c++11 -Wall -Wextra testes/teste_entrada.cpp src/Item.cpp src/Entrada.cpp -Iinclude -o teste_entrada
+./teste_entrada
+
+g++ -std=c++11 -Wall -Wextra testes/teste_inventario.cpp src/Item.cpp src/Entrada.cpp src/Inventario.cpp -Iinclude -o teste_inventario
+./teste_inventario
+
+g++ -std=c++11 -Wall -Wextra testes/teste_coleta.cpp src/Item.cpp src/Entrada.cpp src/Inventario.cpp -Iinclude -o teste_coleta
+./teste_coleta
+
+g++ -std=c++11 -Wall -Wextra testes/teste_descarte.cpp src/Item.cpp src/Entrada.cpp src/Inventario.cpp -Iinclude -o teste_descarte
+./teste_descarte
+
+g++ -std=c++11 -Wall -Wextra testes/teste_personagem.cpp src/Item.cpp src/Entrada.cpp src/Inventario.cpp src/Personagem.cpp -Iinclude -o teste_personagem
+./teste_personagem
 
 ## Onde uso a STL
 
@@ -45,6 +63,9 @@ ele e não outro.
 Escreva com as suas palavras:
 
 - Modelo usado: Claude
-- Um pedido que deu certo, e por que você acha que deu certo: 
-- Um pedido que deu errado, o que veio errado e como você mudou o pedido:
+  
+- Um pedido que deu certo, e por que você acha que deu certo:
+  
+- Um pedido que deu errado, o que veio errado e como você mudou o pedido: 
+  
 - Uma coisa que a IA sugeriu e você recusou, e por quê: Ela me propôs isso: se a pessoa digitar texto onde se espera um número, o programa pede o mesmo dado de novo. Recudei, pois faz mas sentido fazer o programa pedir o dado necessário, como: digite número
