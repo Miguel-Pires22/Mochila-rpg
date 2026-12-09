@@ -1,10 +1,10 @@
 #include <iostream>
 #include <string>
+#include "Catalogo.hpp"
 #include "Interface.hpp"
 #include "Personagem.hpp"
 
-// Etapa 8: pede o nome do personagem e mostra o inventario vazio.
-// O menu (coletar, descartar, ver, sair) entra na etapa 9.
+// Pede o nome do personagem, mostra o inventario vazio e abre o menu.
 int main() {
     std::string nome;
     while (nome.empty()) {
@@ -18,6 +18,8 @@ int main() {
     }
 
     Personagem personagem(nome);
+    Catalogo catalogo;
     mostrarInventario(personagem);
+    executarMenu(personagem, catalogo);
     return 0;
 }
