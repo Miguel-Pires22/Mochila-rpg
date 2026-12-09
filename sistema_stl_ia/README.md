@@ -50,13 +50,13 @@ g++ -std=c++11 -Wall -Wextra testes/teste_personagem.cpp src/Item.cpp src/Entrad
 
 ## Onde uso a STL
 
-Para cada container ou algoritmo da STL que o
-sistema usa: em que classe ele está, o que guarda, e por que você escolheu
-ele e não outro.
-
-| Onde | O quê | Por quê |
-| --- | --- | --- |
-| | | |
+Onde	O quê	Por quê
+Catalogo (std::map<std::string, Item> itens)	Todos os itens do jogo, usando o nome como chave e o Item (nome e peso) como valor	A busca é sempre pelo nome que o jogador digita, e map::find faz isso direto. O map também mantém as chaves em ordem, então a lista já aparece em ordem alfabética sem precisar ordenar. Com um vector seria preciso percorrer tudo para achar um item e ainda ordenar a lista.
+Inventario (std::vector<Entrada> entradas)	As 5 linhas da mochila, cada uma com um item e a quantidade dele. O índice 0–4 é a posição	Tamanho fixo e acesso direto pela posição (entradas[posicao]), que é como o descarte funciona. Também é o container mais simples de ordenar com std::sort.
+Inventario::posicoesLivres() (std::set<int>)	Os índices das entradas vazias	Guarda as posições sem repetir e já em ordem. Assim, *begin() é o primeiro espaço livre (onde entra um item novo) e size() é quantas entradas sobram. Ele é recalculado a partir do vector a cada chamada, então nunca fica desatualizado.
+Inventario::ordenar() (std::sort, de <algorithm>)	Ordena o vector de entradas depois de cada coleta	Usa o operator< da Entrada: os itens vão do mais leve para o mais pesado, o empate é decidido pela ordem alfabética e as entradas vazias ficam no fim. Isso evita escrever um algoritmo de ordenação à mão.
+Catalogo::adicionar() (std::make_pair, de <utility>)	Monta o par (nome, item) para o insert no map	Item não tem construtor sem parâmetros, então itens[nome] = item não compila. O insert com um par pronto resolve isso.
+Interface::mostrarCatalogo() (std::map::const_iterator)	Percorre o catálogo para mostrar a lista na tela	Como o map já está ordenado pelas chaves, os itens saem em ordem alfabética.
 
 ## Como usei a IA
 
