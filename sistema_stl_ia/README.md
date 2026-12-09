@@ -72,6 +72,3 @@ Escreva com as suas palavras:
   
 - Uma coisa que a IA sugeriu e você recusou, e por quê: Ela me propôs isso: se a pessoa digitar texto onde se espera um número, o programa pede o mesmo dado de novo. Recudei, pois faz mas sentido fazer o programa pedir o dado necessário, como: digite número
 
-
-
-## EVOLUÇÃO
